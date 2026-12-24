@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="225" viewBox="0 0 550 225" role="img" aria-labelledby="title">
+  <title id="title">Example for Google. Tick Edge Stable and Bing Search, then choose Google.</title>
+  <rect width="550" height="225" rx="14" fill="#082d3e"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <g fill="#b8f7cb" font-size="16" font-weight="bold">
+      <text x="24" y="33">Active Mode Options</text>
+      <text x="24" y="137">Additional Redirections</text>
+    </g>
+    <path d="M24 102H526" stroke="#436674"/>
+    <g fill="#b8f7cb">
+      <rect x="25" y="53" width="28" height="28" rx="5"/>
+      <rect x="25" y="161" width="28" height="28" rx="5"/>
+    </g>
+    <path d="M31 67l6 6 10-12M31 175l6 6 10-12" stroke="#082d3e" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" fill="none"/>
+    <g fill="#fff4d6" font-size="22">
+      <text x="68" y="75">Edge Stable</text>
+      <text x="68" y="183">Bing Search</text>
+    </g>
+    <rect x="250" y="151" width="275" height="48" rx="7" fill="#fff4d6"/>
+    <text x="267" y="183" font-size="22" fill="#082d3e">Google</text>
+    <path d="M486 171l8 8 8-8" fill="none" stroke="#082d3e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,15 +1,19 @@
 ![Windows Search Redirect — a red fox follows a star through a magnifying glass under the northern lights](.github/banner.png)
 
-Open **Windows Search** web results in your default browser and choose which search engine gets the query.
+Open Start menu and taskbar web searches in your favourite browser, using the search engine you choose.
 
-## Get started
+[![Download MSEdgeRedirect for Windows](.github/download.svg)](https://github.com/rcmaehl/MSEdgeRedirect/releases/download/0.8.0.0/MSEdgeRedirect.exe)
 
-1. In **Settings → Apps → Default apps**, choose your browser and select **Set default**. Use the same steps for Chrome, Firefox, Brave, Opera, Vivaldi or another non-Edge browser.
-2. [Verify and install MSEdgeRedirect](GUIDE.md#set-up-the-browser) in **Active Mode**. It needs administrator approval and can affect other Edge links across the PC.
-3. [Choose a search engine](GUIDE.md#choose-the-search-engine) in **MSER Settings**. Leave **Bing Search** off to keep Bing, or turn it on and pick Google, DuckDuckGo, Brave Search or another provider.
+[Download MSEdgeRedirect.exe](https://github.com/rcmaehl/MSEdgeRedirect/releases/download/0.8.0.0/MSEdgeRedirect.exe) from the developer. It’s the only file you need. Skip GitHub’s **Download ZIP**.
 
-The engine setting is separate from your browser’s own default.
+## Install on Windows 11
 
-Press **Win + S**, type `northern lights forecast Iceland` and open a web result. Check that both the browser and the results page match your choices.
+1. **Pick your browser.** Open **Settings → Apps → Default apps**. Choose Chrome, Firefox, Brave or another browser you use instead of Edge. Click **Set default**.
+2. **Open the installer.** In **Downloads**, double-click **MSEdgeRedirect.exe**. Windows may show **Unknown publisher** because the app is unsigned. If Windows blocks it, stop and [check the download](GUIDE.md#verify-the-download).
+3. **Choose Active Mode.** Review the licence, then select **Active Mode → Next**. This needs administrator permission and can affect other Edge links for everyone on this PC.
+4. **Pick your search engine.** Leave **Edge Stable** ticked. Tick **Bing Search** to switch to Google, DuckDuckGo or another option in the list. To keep Bing, leave it unticked.
+5. Click **Install**, then **Finish**.
 
-[Try a test link](GUIDE.md#try-it) · [Undo the change](GUIDE.md#undo-the-change) · [MSEdgeRedirect on GitHub](https://github.com/rcmaehl/MSEdgeRedirect)
+**Try it.** Press **Win + S**, type `northern lights` and open a web result. It should open in the browser you chose.
+
+[Step-by-step help](GUIDE.md#set-up-the-browser) · [Change search engine](GUIDE.md#choose-the-search-engine) · [Uninstall](GUIDE.md#undo-the-change)
