@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222" role="img" aria-labelledby="title">
+  <title id="title">From Windows Search through MSEdgeRedirect to your default browser</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#082135"/><stop offset=".56" stop-color="#064052"/><stop offset="1" stop-color="#092439"/>
+    </linearGradient>
+    <path id="star" d="M0 -9Q1 -1 8 0Q1 1 0 9Q-1 1 -8 0Q-1 -1 0 -9" fill="#ffe4a3"/>
+    <g id="arrow" stroke="#98efcd" fill="none" stroke-width="4" stroke-linecap="round">
+      <path d="M-62 0H48" stroke-dasharray="1 11"/>
+      <path d="M47 -10L60 0L47 10"/>
+    </g>
+  </defs>
+  <rect width="960" height="222" rx="18" fill="url(#sky)"/>
+  <path d="M0 194L76 165L116 188L192 176L264 209L382 177L516 217L716 162L753 180L811 159L858 193L935 138L960 151V222H0Z" fill="#0a293d" opacity=".64"/>
+  <path d="M0 184L102 217L185 194L244 218L402 197L603 222L811 183L858 213L960 172V222H0Z" fill="#061f33"/>
+  <use href="#star" x="52" y="38"/><use href="#star" x="599" y="56"/><use href="#star" x="905" y="127"/>
+  <use href="#arrow" x="308" y="86"/><use href="#arrow" x="651" y="86"/>
+  <g stroke="#b5f7d8" stroke-width="3" fill="#103749">
+    <rect x="60" y="53" width="89" height="62" rx="12"/>
+    <rect x="166" y="53" width="55" height="62" rx="12"/>
+    <path d="M60 98Q60 108 72 108H137Q149 108 149 98M166 98Q166 108 178 108H209Q221 108 221 98" fill="none"/>
+  </g>
+  <g text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#fff4d6">
+    <text x="104" y="91" font-size="28">Win</text><text x="194" y="91" font-size="28">S</text>
+    <g stroke="#ffbc57" stroke-width="9" fill="none" stroke-linecap="round">
+      <circle cx="471" cy="74" r="37"/><path d="M498 101L523 126"/>
+    </g>
+    <use href="#star" transform="translate(471 74) scale(2.25)"/>
+    <g fill="none" stroke="#b5f7d8" stroke-width="3.5">
+      <rect x="762" y="40" width="116" height="86" rx="12"/><path d="M762 65H878M783 85H840M783 104H820"/>
+    </g>
+    <circle cx="777" cy="53" r="4" fill="#ff9053"/><circle cx="791" cy="53" r="4" fill="#ffdb88"/>
+    <use href="#star" transform="translate(856 101) scale(1.6)"/>
+    <g font-size="26">
+      <text x="140" y="171">Windows Search</text>
+      <text x="480" y="171">MSEdgeRedirect</text>
+      <text x="820" y="171">Default browser</text>
+    </g>
+  </g>
+</svg>
